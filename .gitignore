@@ -1,0 +1,19 @@
+# Generated output
+output/
+
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.egg-info/
+*.egg
+.eggs/
+dist/
+build/
+*.pyc
+
+# Build artifacts
+.pytest_cache/
+.mypy_cache/
+*.egg-info/
